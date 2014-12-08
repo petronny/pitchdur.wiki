@@ -1,3 +1,4 @@
 Welcome to the pitchdur wiki!
 
-[outline](outline)
+[总体设计纲要](outline)
+[现有程序API](api)
