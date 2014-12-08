@@ -45,35 +45,11 @@ API说明
 
 ## 其他函数
 
-### gen_derivative.m
-
-计算向量阶差，只有连续的部分会计算。
-
-### gen_grid.m
-
-输入一些点，在这些点画出垂直的切割线。
-
-### gen_points.m
-
-描点用。输入哪些点就描出哪些点。
-
-### fit_axis.m
-
-按输入的向量调整图像坐标。
-
-### paper_settings.m
-
-纸张设定，用来调整输出的图片大小。
-
-
-### read_lab.m
-
-读`.lab`文件的工具
-
-### tone_parser.m
-
-parse汉语拼音的工具，返回声母，韵母，声调什么的。
-
-### linearfit.m
-线性拟合函数。
-未集成在parafit中，有待删除。
+* gen_derivative.m: 计算向量阶差，只有连续的部分会计算。
+* gen_grid.m: 输入一些点，在这些点画出垂直的切割线。
+* gen_points.m: 描点用。输入哪些点就描出哪些点。
+* fit_axis.m: 按输入的向量调整图像坐标。
+* paper_settings.m: 纸张设定，用来调整输出的图片大小。
+* read_lab.m: 读`.lab`文件的工具
+* tone_parser.m: parse汉语拼音的工具，返回声母，韵母，声调什么的。
+* linearfit.m: 线性拟合函数。未集成在parafit中，有待删除。
